@@ -1,4 +1,4 @@
-# TP1 — Prétraitement et Analyse du Catalogue Netflix
+# Prétraitement et Analyse du Catalogue Netflix
 
 ## Objectif
 Mettre en place un pipeline de Data Engineering complet sur un dataset réel Netflix :
